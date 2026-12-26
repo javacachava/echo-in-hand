@@ -1,0 +1,60 @@
+{
+  "name": "echo-in-hand-demo",
+  "version": "0.1.0",
+  "description": "Prototipo de un asistente de documentos y tareas, en español e inglés: conversación, notas, tareas con confirmación y búsqueda literal en muestras TXT y PDF, y un diseño de producción con recuperación filtrada por propietario, herramientas con esquemas cerrados y voz con credenciales efímeras.",
+  "homepage": "https://oliverascencio.com/demos/echo-in-hand/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/javacachava/echo-in-hand.git"
+  },
+  "bugs": {
+    "url": "https://github.com/javacachava/echo-in-hand/issues"
+  },
+  "author": "Oliver Ascencio",
+  "license": "UNLICENSED",
+  "keywords": [
+    "ai-assistant",
+    "rag",
+    "llm-security",
+    "nextjs",
+    "react",
+    "typescript",
+    "zod",
+    "pdfjs",
+    "pgvector",
+    "accessibility",
+    "i18n",
+    "playwright",
+    "prototype",
+    "portfolio"
+  ],
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 4330",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 4331",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint app components lib next.config.ts",
+    "test": "node tests/domain.mjs && node tests/site.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "1.85.0",
+    "next": "16.4.6",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.1",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "eslint": "10.16.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.74.0"
+  }
+}
