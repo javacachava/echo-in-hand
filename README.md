@@ -119,6 +119,6 @@ docs/                Arquitectura, hoja de ruta, ADR, especificación, QA, dise�
 
 ## Licencia y créditos
 
-El código no tiene licencia de reutilización por ahora; se publica para su revisión. Bricolage Grotesque y Newsreader se distribuyen con licencia SIL OFL; Next.js, React, PDF.js y el resto de dependencias, bajo licencias de código abierto detalladas en [docs/licenses.md](docs/licenses.md). La marca de anillos concéntricos es un vector propio.
+El código y los textos propios se publican bajo licencia MIT (véase [LICENSE](LICENSE)). Bricolage Grotesque y Newsreader se distribuyen con licencia SIL OFL; Next.js, React, PDF.js y el resto de dependencias, bajo licencias de código abierto detalladas en [docs/licenses.md](docs/licenses.md). La marca de anillos concéntricos es un vector propio.
 
 Autoría: Oliver Ascencio · [oliverascencio.com](https://oliverascencio.com)

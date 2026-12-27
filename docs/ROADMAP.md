@@ -108,7 +108,7 @@ Criterios de salida: los hallazgos críticos están corregidos y las limitacione
 4. ¿Qué modelos concretos y qué presupuesto mensual por persona?
 5. ¿Los embeddings los calcula el proveedor o un modelo local? Un modelo local evita enviar el contenido de los documentos a un tercero, a cambio de operarlo.
 6. ¿Se conserva la demostración estática del prototipo cuando exista el servidor?
-7. ¿Qué licencia tendrá el código?
+7. ¿Qué licencia tendrá el código? Resuelto el 27 de diciembre de 2026: licencia MIT (archivo `LICENSE`).
 
 ## Definición de terminado de una fase
 
